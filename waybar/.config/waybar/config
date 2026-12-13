@@ -2,7 +2,7 @@
     "layer": "top",
     "modules-left": ["sway/workspaces", "sway/mode"],
     "modules-center": ["clock"],
-    "modules-right": ["pulseaudio","network", "cpu", "memory", "battery", "tray"],
+    "modules-right": ["pulseaudio", "network", "cpu", "memory", "custom/disk", "battery", "tray"],
     "tray": {
       "icon-size": 15,
       "spacing": 10,
@@ -15,6 +15,12 @@
     "memory": {
         "format": "RAM: {used:0.1f}G/{total:0.1f}G",
         "interval": 3,
+    },
+    "custom/disk": {
+        "exec": "$HOME/.config/waybar/disk-usage.py",
+        "return-type": "json",
+        "interval": 30,
+        "tooltip": true
     },
     "network": {
         "format-wifi": "{essid} ({signalStrength}%)",

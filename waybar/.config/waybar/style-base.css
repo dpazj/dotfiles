@@ -30,6 +30,7 @@ window#waybar {
 #tray,
 #cpu,
 #memory,
+#custom-disk,
 #network,
 #workspaces,
 #mode {
@@ -37,5 +38,25 @@ window#waybar {
     padding: 0px 10px;
     margin: 2px;
     border-radius: 5px;
+}
+
+#custom-disk.warning {
+    background-color: #f9e2af;
+    color: #1e1e2e;
+}
+
+#custom-disk.critical {
+    background-color: #f38ba8;
+    color: #1e1e2e;
+}
+
+tooltip {
+    background-color: #1e1e2e;
+    border: 1px solid #45475a;
+    border-radius: 5px;
+}
+
+tooltip label {
+    color: #ededed;
 }
 
