@@ -26,6 +26,9 @@ window#waybar {
 }
 
 #custom-displays,
+#custom-audio,
+#custom-network,
+#custom-cpu,
 #pulseaudio,
 #battery,
 #tray,
@@ -41,15 +44,27 @@ window#waybar {
     border-radius: 5px;
 }
 
-#custom-displays:hover {
+#custom-displays:hover,
+#custom-audio:hover,
+#custom-network:hover,
+#custom-cpu:hover,
+#pulseaudio:hover,
+#network:hover {
     background-color: #45475a;
 }
 
+#custom-audio.muted,
+#custom-network.disconnected {
+    color: #f38ba8;
+}
+
+#custom-cpu.warning,
 #custom-disk.warning {
     background-color: #f9e2af;
     color: #1e1e2e;
 }
 
+#custom-cpu.critical,
 #custom-disk.critical {
     background-color: #f38ba8;
     color: #1e1e2e;

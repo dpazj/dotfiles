@@ -234,6 +234,10 @@ bar {
 
 # window rules
 for_window [app_id="^(network\.cycles\.)?wdisplays$"] floating enable
+for_window [app_id="^(org\.pulseaudio\.)?pavucontrol$"] floating enable
+for_window [app_id="^(org\.gnome\.)?nm-connection-editor$"] floating enable
+for_window [app_id="com.jpaz.nmtui"] floating enable
+for_window [app_id="com.jpaz.sysmon"] floating enable
 
 # startup applications
 for_window [app_id="spotify"] move to workspace 10

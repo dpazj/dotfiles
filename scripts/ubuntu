@@ -22,10 +22,12 @@ packages=(
     brightnessctl     # name gives it away
     rofi
     pulseaudio-utils
+    pavucontrol # audio mixer ui
     wl-clipboard
     grim #screenshot
     slurp #selected region
     wdisplays # display configuration ui
+    network-manager-gnome # network manager ui
 
     # xorg
     # lightdm
