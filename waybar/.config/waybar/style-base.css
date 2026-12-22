@@ -25,6 +25,7 @@ window#waybar {
     background-color: #4c566a;
 }
 
+#custom-displays,
 #pulseaudio,
 #battery,
 #tray,
@@ -38,6 +39,10 @@ window#waybar {
     padding: 0px 10px;
     margin: 2px;
     border-radius: 5px;
+}
+
+#custom-displays:hover {
+    background-color: #45475a;
 }
 
 #custom-disk.warning {

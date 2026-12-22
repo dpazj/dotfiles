@@ -25,6 +25,7 @@ packages=(
     wl-clipboard
     grim #screenshot
     slurp #selected region
+    wdisplays # display configuration ui
 
     # xorg
     # lightdm

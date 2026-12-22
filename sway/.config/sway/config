@@ -232,6 +232,9 @@ bar {
     swaybar_command waybar
 }
 
+# window rules
+for_window [app_id="^(network\.cycles\.)?wdisplays$"] floating enable
+
 # startup applications
 for_window [app_id="spotify"] move to workspace 10
 for_window [class="Spotify"] move to workspace 10
