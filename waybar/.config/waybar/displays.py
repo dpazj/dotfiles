@@ -4,6 +4,7 @@
 import html
 import json
 import shutil
+import signal
 import subprocess
 import sys
 
@@ -198,6 +199,7 @@ def emit() -> None:
 
 
 def run_module() -> int:
+    signal.signal(signal.SIGTERM, lambda *_: (_ for _ in ()).throw(SystemExit(0)))
     emit()
     proc = subprocess.Popen(
         ["swaymsg", "-t", "subscribe", "-m", '["output"]'],
@@ -210,7 +212,7 @@ def run_module() -> int:
         for line in proc.stdout:
             if line.strip():
                 emit()
-    except (KeyboardInterrupt, BrokenPipeError):
+    except (KeyboardInterrupt, BrokenPipeError, SystemExit):
         pass
     finally:
         proc.terminate()
