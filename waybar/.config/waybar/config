@@ -2,7 +2,7 @@
     "layer": "top",
     "modules-left": ["sway/workspaces", "sway/mode"],
     "modules-center": ["clock"],
-    "modules-right": ["pulseaudio", "network", "cpu", "memory", "custom/disk", "battery", "tray"],
+    "modules-right": ["custom/displays", "pulseaudio", "network", "cpu", "memory", "custom/disk", "battery", "tray"],
     "tray": {
       "icon-size": 15,
       "spacing": 10,
@@ -15,6 +15,13 @@
     "memory": {
         "format": "RAM: {used:0.1f}G/{total:0.1f}G",
         "interval": 3,
+    },
+    "custom/displays": {
+        "exec": "$HOME/.config/waybar/displays.py",
+        "return-type": "json",
+        "restart-interval": 5,
+        "tooltip": true,
+        "on-click": "$HOME/.config/waybar/displays.py --open"
     },
     "custom/disk": {
         "exec": "$HOME/.config/waybar/disk-usage.py",
